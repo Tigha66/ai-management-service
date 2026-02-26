@@ -1,0 +1,297 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>AI Employee Management Service | Powered by OpenClaw</title>
+  <script src="https://cdn.tailwindcss.com"></script>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+  <style>
+    * { font-family: 'Inter', sans-serif; }
+    .gradient-bg { background: linear-gradient(135deg, #0f0c29 0%, #302b63 50%, #24243e 100%); }
+    .glass { background: rgba(255,255,255,0.05); backdrop-filter: blur(20px); border: 1px solid rgba(255,255,255,0.1); }
+    .glow { box-shadow: 0 0 60px rgba(139, 92, 246, 0.3); }
+    .gradient-text { background: linear-gradient(135deg, #667eea 0%, #764ba2 50%, #f093fb 100%); -webkit-background-clip: text; -webkit-text-fill-color: transparent; }
+    .float { animation: float 6s ease-in-out infinite; }
+    @keyframes float { 0%, 100% { transform: translateY(0px); } 50% { transform: translateY(-20px); } }
+  </style>
+</head>
+<body class="gradient-bg min-h-screen text-white">
+  <!-- Header -->
+  <header class="fixed top-0 left-0 right-0 z-50 glass">
+    <div class="max-w-7xl mx-auto px-6 py-4 flex items-center justify-between">
+      <div class="flex items-center gap-3">
+        <div class="w-10 h-10 rounded-xl bg-gradient-to-r from-purple-500 to-pink-500 flex items-center justify-center">
+          <span class="text-xl">🤖</span>
+        </div>
+        <span class="text-xl font-bold">AI Employee Management</span>
+      </div>
+      <a href="#contact" class="px-5 py-2 bg-purple-600 rounded-full font-medium hover:bg-purple-500 transition">Get Started</a>
+    </div>
+  </header>
+
+  <!-- Hero -->
+  <section class="pt-32 pb-20 px-6">
+    <div class="max-w-7xl mx-auto text-center">
+      <div class="inline-flex items-center gap-2 px-4 py-2 rounded-full glass text-sm mb-8">
+        <span class="w-2 h-2 rounded-full bg-green-500 animate-pulse"></span>
+        Powered by OpenClaw Technology
+      </div>
+      
+      <h1 class="text-5xl md:text-7xl font-bold mb-6 leading-tight">
+        Your AI Employee,<br>
+        <span class="gradient-text">Managed by Us</span>
+      </h1>
+      
+      <p class="text-xl text-white/70 max-w-2xl mx-auto mb-10">
+        We set up, manage, and optimize your AI employee so you can focus on revenue. 
+        Zero technical work. Maximum results.
+      </p>
+      
+      <div class="flex flex-col sm:flex-row items-center justify-center gap-4">
+        <a href="#pricing" class="px-8 py-4 bg-gradient-to-r from-purple-600 to-pink-600 rounded-full font-semibold text-lg hover:scale-105 transition glow">
+          View Pricing
+        </a>
+        <a href="#contact" class="px-8 py-4 glass rounded-full font-semibold text-lg hover:bg-white/10 transition">
+          Book Consultation
+        </a>
+      </div>
+    </div>
+  </section>
+
+  <!-- Why Managed -->
+  <section class="py-20 px-6">
+    <div class="max-w-7xl mx-auto">
+      <div class="text-center mb-16">
+        <h2 class="text-4xl font-bold mb-4">Why Choose Managed Service?</h2>
+        <p class="text-white/60">We handle the tech. You handle the business.</p>
+      </div>
+
+      <div class="grid md:grid-cols-3 gap-8">
+        <div class="glass rounded-3xl p-8">
+          <div class="w-16 h-16 rounded-2xl bg-blue-500/20 flex items-center justify-center text-3xl mb-6">⚡</div>
+          <h3 class="text-2xl font-bold mb-4">Zero Setup Work</h3>
+          <p class="text-white/60">We connect everything - your CRM, calendar, email, and more. Just tell us what you need.</p>
+        </div>
+
+        <div class="glass rounded-3xl p-8">
+          <div class="w-16 h-16 rounded-2xl bg-pink-500/20 flex items-center justify-center text-3xl mb-6">🔧</div>
+          <h3 class="text-2xl font-bold mb-4">We Maintain It</h3>
+          <p class="text-white/60">Weekly tuning, monthly reports, 24/7 monitoring. We make sure your AI keeps improving.</p>
+        </div>
+
+        <div class="glass rounded-3xl p-8">
+          <div class="w-16 h-16 rounded-2xl bg-green-500/20 flex items-center justify-center text-3xl mb-6">📈</div>
+          <h3 class="text-2xl font-bold mb-4">Cost Predictable</h3>
+          <p class="text-white/60">Fixed monthly fee. No surprise bills. We handle all API costs within your plan.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Pricing -->
+  <section id="pricing" class="py-20 px-6">
+    <div class="max-w-7xl mx-auto">
+      <div class="text-center mb-16">
+        <h2 class="text-4xl font-bold mb-4">Simple, Transparent Pricing</h2>
+        <p class="text-white/60">One monthly fee covers everything</p>
+      </div>
+
+      <div class="grid md:grid-cols-3 gap-8 max-w-5xl mx-auto">
+        <!-- Bronze -->
+        <div class="glass rounded-3xl p-8">
+          <h3 class="text-xl font-semibold mb-2">🥉 Bronze</h3>
+          <div class="mb-6">
+            <span class="text-4xl font-bold">£500</span>
+            <span class="text-white/60">/month</span>
+          </div>
+          <p class="text-white/60 mb-6">For small businesses</p>
+          <ul class="space-y-3 text-white/80 mb-8">
+            <li class="flex items-center gap-2"><span class="text-green-400">✓</span> AI FAQ Responses</li>
+            <li class="flex items-center gap-2"><span class="text-green-400">✓</span> Email Support Triage</li>
+            <li class="flex items-center gap-2"><span class="text-green-400">✓</span> Basic Knowledge Base</li>
+            <li class="flex items-center gap-2"><span class="text-green-400">✓</span> Weekly Updates</li>
+            <li class="flex items-center gap-2"><span class="text-green-400">✓</span> Monthly Report</li>
+            <li class="flex items-center gap-2"><span class="text-green-400">✓</span> Setup: £1,000</li>
+          </ul>
+          <a href="#contact" class="block text-center py-3 border border-blue-500 rounded-full font-medium hover:bg-blue-500 transition">
+            Get Started
+          </a>
+        </div>
+
+        <!-- Silver -->
+        <div class="glass rounded-3xl p-8 border-2 border-purple-500 glow">
+          <div class="absolute -top-4 left-1/2 -translate-x-1/2 px-4 py-1 bg-purple-500 rounded-full text-sm font-medium">Most Popular</div>
+          <h3 class="text-xl font-semibold mb-2">🥈 Silver</h3>
+          <div class="mb-6">
+            <span class="text-4xl font-bold">£1,000</span>
+            <span class="text-white/60">/month</span>
+          </div>
+          <p class="text-white/60 mb-6">For growing businesses</p>
+          <ul class="space-y-3 text-white/80 mb-8">
+            <li class="flex items-center gap-2"><span class="text-green-400">✓</span> Everything in Bronze</li>
+            <li class="flex items-center gap-2"><span class="text-green-400">✓</span> Appointment Booking</li>
+            <li class="flex items-center gap-2"><span class="text-green-400">✓</span> Lead Qualification</li>
+            <li class="flex items-center gap-2"><span class="text-green-400">✓</span> Calendar Integration</li>
+            <li class="flex items-center gap-2"><span class="text-green-400">✓</span> CRM Integration</li>
+            <li class="flex items-center gap-2"><span class="text-green-400">✓</span> Priority Support</li>
+            <li class="flex items-center gap-2"><span class="text-green-400">✓</span> Setup: £2,000</li>
+          </ul>
+          <a href="#contact" class="block text-center py-3 bg-purple-600 rounded-full font-medium hover:bg-purple-500 transition">
+            Get Started
+          </a>
+        </div>
+
+        <!-- Gold -->
+        <div class="glass rounded-3xl p-8">
+          <h3 class="text-xl font-semibold mb-2">🥇 Gold</h3>
+          <div class="mb-6">
+            <span class="text-4xl font-bold">£2,000</span>
+            <span class="text-white/60">/month</span>
+          </div>
+          <p class="text-white/60 mb-6">For scaling businesses</p>
+          <ul class="space-y-3 text-white/80 mb-8">
+            <li class="flex items-center gap-2"><span class="text-green-400">✓</span> Everything in Silver</li>
+            <li class="flex items-center gap-2"><span class="text-green-400">✓</span> Complex Workflows</li>
+            <li class="flex items-center gap-2"><span class="text-green-400">✓</span> Quote Generation</li>
+            <li class="flex items-center gap-2"><span class="text-green-400">✓</span> Multi-channel (Voice + Chat)</li>
+            <li class="flex items-center gap-2"><span class="text-green-400">✓</span> Dedicated Account Manager</li>
+            <li class="flex items-center gap-2"><span class="text-green-400">✓</span> Weekly Tuning Calls</li>
+            <li class="flex items-center gap-2"><span class="text-green-400">✓</span> Setup: £3,000</li>
+          </ul>
+          <a href="#contact" class="block text-center py-3 border border-yellow-500 rounded-full font-medium hover:bg-yellow-500 transition">
+            Get Started
+          </a>
+        </div>
+      </div>
+
+      <div class="mt-12 text-center">
+        <p class="text-white/60 mb-4">All plans include: AI maintenance, API costs, monitoring, and support</p>
+        <p class="text-green-400 font-medium">🎁 First 3 clients: Setup fee WAIVED</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- What's Included -->
+  <section class="py-20 px-6 bg-black/20">
+    <div class="max-w-7xl mx-auto">
+      <div class="text-center mb-16">
+        <h2 class="text-4xl font-bold mb-4">What's Included</h2>
+        <p class="text-white/60">Everything you need for a worry-free AI employee</p>
+      </div>
+
+      <div class="grid md:grid-cols-2 gap-8">
+        <div class="glass rounded-3xl p-8">
+          <h3 class="text-2xl font-bold mb-6">🔧 Technical Setup</h3>
+          <ul class="space-y-4 text-white/80">
+            <li class="flex items-center gap-3"><span class="text-green-400">✓</span> Connect your email (Gmail/Outlook)</li>
+            <li class="flex items-center gap-3"><span class="text-green-400">✓</span> Connect your calendar</li>
+            <li class="flex items-center gap-3"><span class="text-green-400">✓</span> Connect your CRM</li>
+            <li class="flex items-center gap-3"><span class="text-green-400">✓</span> Train AI on your business</li>
+            <li class="flex items-center gap-3"><span class="text-green-400">✓</span> Configure responses</li>
+            <li class="flex items-center gap-3"><span class="text-green-400">✓</span> Set up integrations</li>
+          </ul>
+        </div>
+
+        <div class="glass rounded-3xl p-8">
+          <h3 class="text-2xl font-bold mb-6">📊 Ongoing Management</h3>
+          <ul class="space-y-4 text-white/80">
+            <li class="flex items-center gap-3"><span class="text-green-400">✓</span> Weekly tuning sessions</li>
+            <li class="flex items-center gap-3"><span class="text-green-400">✓</span> Monthly business reports</li>
+            <li class="flex items-center gap-3"><span class="text-green-400">✓</span> 24/7 AI monitoring</li>
+            <li class="flex items-center gap-3"><span class="text-green-400">✓</span> Error handling & fixes</li>
+            <li class="flex items-center gap-3"><span class="text-green-400">✓</span> API cost management</li>
+            <li class="flex items-center gap-3"><span class="text-green-400">✓</span> Priority support</li>
+          </ul>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- How It Works -->
+  <section class="py-20 px-6">
+    <div class="max-w-7xl mx-auto">
+      <div class="text-center mb-16">
+        <h2 class="text-4xl font-bold mb-4">How It Works</h2>
+        <p class="text-white/60">Simple process, powerful results</p>
+      </div>
+
+      <div class="grid md:grid-cols-4 gap-6">
+        <div class="text-center">
+          <div class="w-16 h-16 mx-auto rounded-full bg-purple-500/20 flex items-center justify-center text-2xl font-bold mb-4">1</div>
+          <h3 class="font-semibold mb-2">Book Call</h3>
+          <p class="text-white/60 text-sm">We discuss your needs</p>
+        </div>
+        <div class="text-center">
+          <div class="w-16 h-16 mx-auto rounded-full bg-purple-500/20 flex items-center justify-center text-2xl font-bold mb-4">2</div>
+          <h3 class="font-semibold mb-2">We Setup</h3>
+          <p class="text-white/60 text-sm">Connect everything (5 days)</p>
+        </div>
+        <div class="text-center">
+          <div class="w-16 h-16 mx-auto rounded-full bg-purple-500/20 flex items-center justify-center text-2xl font-bold mb-4">3</div>
+          <h3 class="font-semibold mb-2">AI Goes Live</h3>
+          <p class="text-white/60 text-sm">Starts working 24/7</p>
+        </div>
+        <div class="text-center">
+          <div class="w-16 h-16 mx-auto rounded-full bg-purple-500/20 flex items-center justify-center text-2xl font-bold mb-4">4</div>
+          <h3 class="font-semibold mb-2">We Manage</h3>
+          <p class="text-white/60 text-sm">You focus on revenue</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Contact -->
+  <section id="contact" class="py-20 px-6">
+    <div class="max-w-2xl mx-auto glass rounded-3xl p-8 md:p-12">
+      <div class="text-center mb-8">
+        <h2 class="text-3xl font-bold mb-4">Ready to Get Started?</h2>
+        <p class="text-white/60">Book your free consultation call</p>
+      </div>
+
+      <form class="space-y-6">
+        <div>
+          <label class="block text-sm text-white/60 mb-2">Name</label>
+          <input type="text" class="w-full px-4 py-3 bg-white/5 border border-white/10 rounded-xl focus:outline-none focus:border-purple-500" placeholder="Your name">
+        </div>
+        <div>
+          <label class="block text-sm text-white/60 mb-2">Company</label>
+          <input type="text" class="w-full px-4 py-3 bg-white/5 border border-white/10 rounded-xl focus:outline-none focus:border-purple-500" placeholder="Company name">
+        </div>
+        <div>
+          <label class="block text-sm text-white/60 mb-2">Email</label>
+          <input type="email" class="w-full px-4 py-3 bg-white/5 border border-white/10 rounded-xl focus:outline-none focus:border-purple-500" placeholder="you@company.com">
+        </div>
+        <div>
+          <label class="block text-sm text-white/60 mb-2">Which plan interests you?</label>
+          <select class="w-full px-4 py-3 bg-white/5 border border-white/10 rounded-xl focus:outline-none focus:border-purple-500">
+            <option>Bronze (£500/mo)</option>
+            <option>Silver (£1,000/mo)</option>
+            <option>Gold (£2,000/mo)</option>
+            <option>Not sure - need advice</option>
+          </select>
+        </div>
+        <button type="submit" class="w-full py-4 bg-gradient-to-r from-purple-600 to-pink-600 rounded-xl font-semibold hover:scale-[1.02] transition">
+          Book Free Consultation
+        </button>
+      </form>
+    </div>
+  </section>
+
+  <!-- Footer -->
+  <footer class="py-12 px-6 border-t border-white/10">
+    <div class="max-w-7xl mx-auto flex flex-col md:flex-row items-center justify-between gap-6">
+      <div class="flex items-center gap-3">
+        <div class="w-8 h-8 rounded-lg bg-gradient-to-r from-purple-500 to-pink-500 flex items-center justify-center">
+          <span>🤖</span>
+        </div>
+        <span class="font-semibold">AI Employee Management</span>
+      </div>
+      <p class="text-white/60 text-sm">© 2026. Powered by OpenClaw.</p>
+      <div class="flex items-center gap-4">
+        <a href="mailto:tigha66@gmail.com" class="text-white/60 hover:text-white transition">tigha66@gmail.com</a>
+      </div>
+    </div>
+  </footer>
+</body>
+</html>
